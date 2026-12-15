@@ -1,19 +1,5 @@
 [
   {
-    "id": "auto-18",
-    "name": "Job Fair",
-    "date": "2026-12-14",
-    "region": "Egra",
-    "category": "District Employment Exchange Fairs",
-    "org": "District Employment Exchange, Egra",
-    "fmt": "In-person",
-    "fee": "On request",
-    "regClose": "",
-    "est": null,
-    "skills": [],
-    "url": "https://ncs.gov.in/job-fair-list"
-  },
-  {
     "id": "auto-16",
     "name": "Job Fair in Bhadohi (Sant Ravidas Nagar)",
     "date": "2026-12-16",
